@@ -28,7 +28,7 @@
 
 [8. Referências](#c8)
 
-[Link para fluxo de telas: https://www.canva.com/design/DAHJebfiO4A/NqxvsvUgwcbkv3LeEEnRwA/edit](#c9)
+[Anexos](#c9)
 
 <br>
 
