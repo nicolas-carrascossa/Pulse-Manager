@@ -1603,7 +1603,7 @@ O protótipo apresenta a tela de visão geral do painel na perspetiva do aluno, 
 
 
 <div align="center">
-<img src="./assets/ProtótipoF.png"><br>
+<img src="./assets/PrototipoF.png"><br>
 <sub>Fonte: Autoria própria (2026).</sub><br>
 </div>
 
@@ -1612,7 +1612,7 @@ Dashboard de saúde mental. Exibe 4 KPIs no topo (humor médio, check-ins semana
 </div>
 
 <div align="center">
-<img src="./assets/ProtótipoFE.png"><br>
+<img src="./assets/PrototipoFE.png"><br>
 <sub>Fonte: Autoria própria (2026).</sub><br>
 </div>
 
