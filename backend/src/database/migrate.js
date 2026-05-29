@@ -1,5 +1,3 @@
-﻿// Placeholder: suite futura para UC-13
+﻿// Placeholder: execucao futura das migrations SQL
 // Este arquivo ainda nao possui implementacao funcional; sera preenchido pela equipe durante o desenvolvimento.
-
-test.todo('implementacao pendente');
 
