@@ -6,7 +6,5 @@ coverage/
 *.log
 .env
 .env.*.local
-nicolas/
 claude/
-CONTEXT_NICOLAS.md
 .claude/
