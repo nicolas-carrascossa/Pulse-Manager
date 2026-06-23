@@ -37,3 +37,13 @@ temp/
 .idea/
 .DS_Store
 Thumbs.db
+# Added by code-review-graph
+.code-review-graph/
+
+.mcp.json
+
+CLAUDE.md 
+
+graphify-out/
+
+.claude/
